@@ -4,13 +4,6 @@ Gabriel Salermo
 
 Java Backend Developer · Engenharia da Computação · Automação
 
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=B91C1C&center=true&vCenter=true&width=560&lines=Java+%7C+Spring+Boot+%7C+PostgreSQL;REST+APIs+%7C+Arquitetura+%7C+Testes;Software+para+resolver+problemas+reais;Rob%C3%B3tica+%7C+Automa%C3%A7%C3%A3o+%7C+Embarcados"
-    alt="Typing SVG"
-  />
-</a>
-
 <br />
 
 <a href="https://salermodev.netlify.app/">
