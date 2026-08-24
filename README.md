@@ -71,13 +71,13 @@ Arduino · ESP32 / ESP8266 · Sensores · IoT · Robótica · Integração softw
 
 📌 Em resumo
 
-💼 Embrapa: desenvolvimento Java + Spring Boot, APIs REST e PostgreSQL.
+💼 Estagiário na embrapa: desenvolvimento Java + Spring Boot, APIs REST e PostgreSQL.
 
-🎓 UFRB: Engenharia da Computação.
+🎓 Estudante da UFRB: Engenharia da Computação.
 
-🤖 RAS-IEEE: robótica, automação e experiência em liderança.
+🤖 Voluntario da RAS-IEEE: robótica, automação e experiência em liderança.
 
-🔬 PIPETA / CNPq: pesquisa aplicada em irrigação autônoma, sensores e sistemas embarcados.
+🔬 Pesquisador PIPETA / CNPq: pesquisa aplicada em irrigação autônoma, sensores e sistemas embarcados.
 
 🎯 Foco profissional: Backend Java, arquitetura de APIs e engenharia de software.
 
