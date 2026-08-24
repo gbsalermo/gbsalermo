@@ -1,92 +1,87 @@
 <div align="center">
 
-Gabriel Salermo
-
-Java Backend Developer · Engenharia da Computação · Automação
-
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=B91C1C&center=true&vCenter=true&width=560&lines=Java+%7C+Spring+Boot+%7C+PostgreSQL;REST+APIs+%7C+Arquitetura+%7C+Testes;Software+para+resolver+problemas+reais;Rob%C3%B3tica+%7C+Automa%C3%A7%C3%A3o+%7C+Embarcados"
-    alt="Typing SVG"
-  />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=800&color=B91C1C&center=true&vCenter=true&width=760&lines=GS+%2F%2F+GABRIEL+SALERMO;JAVA+BACKEND+DEVELOPER;SPRING+BOOT+%2F+REST+%2F+POSTGRESQL;SYSTEMS+%2F+AUTOMATION+%2F+ROBOTICS" alt="Typing header" />
 
 <br />
 
 <a href="https://salermodev.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfólio-salermodev.netlify.app-B91C1C?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfólio" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-B91C1C?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://salermodev.netlify.app/CurriculoSalermo.pdf">
+  <img src="https://img.shields.io/badge/RESUME-09090B?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume" />
 </a>
 <a href="https://www.linkedin.com/in/gbsalermo">
-  <img src="https://img.shields.io/badge/LinkedIn-gbsalermo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-09090B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:salermojgabriel@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/EMAIL-09090B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
-
-<br /><br />
 
 </div>
 
-👨‍💻 Sobre mim
+---
 
-Sou estudante de Engenharia da Computação na UFRB e desenvolvedor com foco em backend Java. Atualmente atuo como estagiário de desenvolvimento na Embrapa, trabalhando com manutenção e evolução de sistemas reais em Java, Spring Boot, APIs REST e PostgreSQL, além de contato com frontend em Vue.js.
+## `> identity.scan()`
 
-Minha trajetória também passa por redes de computadores, robótica, automação e sistemas embarcados. Essa combinação me ajuda a pensar software não apenas como código, mas como parte de processos maiores, com regras, operação, pessoas e restrições reais.
+```java
+Developer gabriel = new Developer(
+    "Gabriel Salermo",
+    "Java Backend Developer",
+    "Computer Engineering @ UFRB"
+);
 
-Também participei da diretoria da RAS-IEEE UFRB, incluindo atuação na vice-presidência, e desenvolvi projetos acadêmicos de pesquisa e automação.
+gabriel.current("Embrapa");
+gabriel.focus("Spring Boot", "REST APIs", "Architecture", "PostgreSQL");
+gabriel.sideQuests("Robotics", "Automation", "Embedded Systems");
+```
 
-🛠️ Stack
+---
 
-Backend & Arquitetura
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,maven" alt="Java, Spring e Maven" />
-</p>
-
-Java · Spring Boot · JPA / Hibernate · REST APIs · Maven · Swagger / OpenAPI · JUnit / Mockito
-
-Dados, infraestrutura & ferramentas
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,linux,cloudflare" alt="PostgreSQL, MySQL, MongoDB, Git, GitHub, Linux e Cloudflare" />
-</p>
-
-PostgreSQL · MySQL · MongoDB · Git / GitHub · GitHub Actions · Linux · Cloudflare Workers
-
-Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue" alt="HTML, CSS, JavaScript, TypeScript, React e Vue" />
-</p>
-
-HTML · CSS · JavaScript · TypeScript · React · Vue.js
-
-Automação & Embarcados
-
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino,cpp,python" alt="Arduino, C++ e Python" />
-</p>
-
-Arduino · ESP32 / ESP8266 · Sensores · IoT · Robótica · Integração software-hardware
-
-📌 Em resumo
-
-💼 Estagiário na embrapa: desenvolvimento Java + Spring Boot, APIs REST e PostgreSQL.
-
-🎓 Estudante da UFRB: Engenharia da Computação.
-
-🤖 Voluntario da RAS-IEEE: robótica, automação e experiência em liderança.
-
-🔬 Pesquisador PIPETA / CNPq: pesquisa aplicada em irrigação autônoma, sensores e sistemas embarcados.
-
-🎯 Foco profissional: Backend Java, arquitetura de APIs e engenharia de software.
-
-🌍 Idiomas
-
-🇺🇸 Inglês: intermediário
-
-🇪🇸 Espanhol: básico
+## `> stack.load()`
 
 <div align="center">
-  <sub>Java Backend · Engenharia · Automação</sub>
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,postgres,mysql,mongodb,git,github,linux,cloudflare,python,js,ts,react,vue,arduino,cpp" alt="Tech stack" />
+</div>
+
+```text
+[BACKEND]   Java ████████████████████ Spring Boot · JPA · REST · OpenAPI
+[DATA]      SQL  ██████████████████░░ PostgreSQL · MySQL · MongoDB
+[FRONT]     Web  █████████████░░░░░░░ JS · TS · React · Vue
+[SYSTEMS]   Ops  ███████████████░░░░░ Git · Linux · Actions · Cloudflare
+[HARDWARE]  IoT  ███████████████░░░░░ Arduino · ESP32 · Sensors · Robotics
+```
+
+---
+
+## `> telemetry`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=gbsalermo&show_icons=true&hide_border=true&bg_color=00000000&title_color=B91C1C&icon_color=B91C1C&text_color=9CA3AF&ring_color=B91C1C" height="165" alt="GitHub stats" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gbsalermo&layout=compact&hide_border=true&bg_color=00000000&title_color=B91C1C&text_color=9CA3AF" height="165" alt="Top languages" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gbsalermo&bg_color=00000000&color=71717A&line=B91C1C&point=EF4444&area=true&hide_border=true&custom_title=DEVELOPMENT%20TELEMETRY" width="96%" alt="Development telemetry" />
+
+</div>
+
+---
+
+## `> current.status`
+
+```text
+WORK     ● Embrapa / Java + Spring Boot
+STUDY    ● Computer Engineering / UFRB
+FOCUS    ● Backend architecture / APIs / reliable systems
+MODE     ● BUILDING
+```
+
+<div align="center">
+
+`JAVA BACKEND // SYSTEMS // AUTOMATION`
+
 </div>
