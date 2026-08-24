@@ -1,92 +1,99 @@
 <div align="center">
 
-Gabriel Salermo
+# GS // Gabriel Salermo
 
-Java Backend Developer · Engenharia da Computação · Automação
-
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=B91C1C&center=true&vCenter=true&width=560&lines=Java+%7C+Spring+Boot+%7C+PostgreSQL;REST+APIs+%7C+Arquitetura+%7C+Testes;Software+para+resolver+problemas+reais;Rob%C3%B3tica+%7C+Automa%C3%A7%C3%A3o+%7C+Embarcados"
-    alt="Typing SVG"
-  />
-</a>
-
-<br />
+### Backend systems, automation and software-hardware integration
 
 <a href="https://salermodev.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfólio-salermodev.netlify.app-B91C1C?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfólio" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-B91C1C?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://salermodev.netlify.app/CurriculoSalermo.pdf">
+  <img src="https://img.shields.io/badge/RESUME-111113?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" />
 </a>
 <a href="https://www.linkedin.com/in/gbsalermo">
-  <img src="https://img.shields.io/badge/LinkedIn-gbsalermo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-111113?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:salermojgabriel@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/EMAIL-111113?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-
-<br /><br />
 
 </div>
 
-👨‍💻 Sobre mim
+---
 
-Sou estudante de Engenharia da Computação na UFRB e desenvolvedor com foco em backend Java. Atualmente atuo como estagiário de desenvolvimento na Embrapa, trabalhando com manutenção e evolução de sistemas reais em Java, Spring Boot, APIs REST e PostgreSQL, além de contato com frontend em Vue.js.
+## `01 // system identity`
 
-Minha trajetória também passa por redes de computadores, robótica, automação e sistemas embarcados. Essa combinação me ajuda a pensar software não apenas como código, mas como parte de processos maiores, com regras, operação, pessoas e restrições reais.
+```text
+┌───────────────────────────────────────────────────────────────┐
+│  GABRIEL SALERMO                                              │
+│                                                               │
+│  Java Backend Developer                                      │
+│  Computer Engineering @ UFRB                                 │
+│  Currently building real systems @ Embrapa                   │
+└───────────────────────────────────────────────────────────────┘
+```
 
-Também participei da diretoria da RAS-IEEE UFRB, incluindo atuação na vice-presidência, e desenvolvi projetos acadêmicos de pesquisa e automação.
+---
 
-🛠️ Stack
+## `02 // system map`
 
-Backend & Arquitetura
+```text
+                              GABRIEL
+                                 │
+              ┌──────────────────┼──────────────────┐
+              │                  │                  │
+              ▼                  ▼                  ▼
+          BACKEND             SYSTEMS            HARDWARE
+              │                  │                  │
+        Java / Spring       Python / TS        ESP32 / Arduino
+        REST APIs           Cloudflare         Sensors / IoT
+        JPA / Hibernate     GitHub Actions      Robotics
+        PostgreSQL          Linux               Automation
+              │                  │                  │
+              └──────────────────┼──────────────────┘
+                                 ▼
+                         REAL-WORLD SOFTWARE
+```
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,maven" alt="Java, Spring e Maven" />
-</p>
+Meu foco principal está em **backend Java**, mas gosto de trabalhar entendendo o sistema inteiro: dados, infraestrutura, interface e, quando necessário, o hardware que existe do outro lado.
 
-Java · Spring Boot · JPA / Hibernate · REST APIs · Maven · Swagger / OpenAPI · JUnit / Mockito
+---
 
-Dados, infraestrutura & ferramentas
+## `03 // operating stack`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,linux,cloudflare" alt="PostgreSQL, MySQL, MongoDB, Git, GitHub, Linux e Cloudflare" />
-</p>
-
-PostgreSQL · MySQL · MongoDB · Git / GitHub · GitHub Actions · Linux · Cloudflare Workers
-
-Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue" alt="HTML, CSS, JavaScript, TypeScript, React e Vue" />
-</p>
-
-HTML · CSS · JavaScript · TypeScript · React · Vue.js
-
-Automação & Embarcados
-
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino,cpp,python" alt="Arduino, C++ e Python" />
-</p>
-
-Arduino · ESP32 / ESP8266 · Sensores · IoT · Robótica · Integração software-hardware
-
-📌 Em resumo
-
-💼 Estagiário na embrapa: desenvolvimento Java + Spring Boot, APIs REST e PostgreSQL.
-
-🎓 Estudante da UFRB: Engenharia da Computação.
-
-🤖 Voluntario da RAS-IEEE: robótica, automação e experiência em liderança.
-
-🔬 Pesquisador PIPETA / CNPq: pesquisa aplicada em irrigação autônoma, sensores e sistemas embarcados.
-
-🎯 Foco profissional: Backend Java, arquitetura de APIs e engenharia de software.
-
-🌍 Idiomas
-
-🇺🇸 Inglês: intermediário
-
-🇪🇸 Espanhol: básico
+| Layer | Technologies |
+| --- | --- |
+| **Backend** | Java · Spring Boot · JPA/Hibernate · REST APIs · Maven · Swagger/OpenAPI · JUnit/Mockito |
+| **Data** | PostgreSQL · MySQL · MongoDB |
+| **Frontend** | JavaScript · TypeScript · React · Vue.js |
+| **Infra** | Git · GitHub Actions · Linux · Cloudflare Workers |
+| **Embedded** | Arduino · ESP32/ESP8266 · Sensors · IoT · Robotics |
 
 <div align="center">
-  <sub>Java Backend · Engenharia · Automação</sub>
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,git,github,linux,cloudflare,python,ts,react,vue,arduino,cpp" alt="Main technologies" />
+</div>
+
+---
+
+## `04 // current route`
+
+```text
+2026 ───────────────► Embrapa
+                      Java · Spring Boot · REST · PostgreSQL
+
+2022 ───────────────► UFRB
+                      Computer Engineering
+
+2024 ───────────────► RAS IEEE / Research
+                      Robotics · Automation · Leadership
+```
+
+---
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gbsalermo&bg_color=00000000&color=9CA3AF&line=B91C1C&point=B91C1C&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY" width="96%" alt="GitHub activity" />
+
+<sub>BACKEND ↔ SYSTEMS ↔ HARDWARE</sub>
+
 </div>
