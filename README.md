@@ -100,9 +100,6 @@ Também participei da diretoria da **RAS-IEEE UFRB**, incluindo atuação na vic
 - 🇪🇸 **Espanhol:** básico
 
 ---
-
-<sub><b>BACKEND ↔ SYSTEMS ↔ HARDWARE</b></sub>
-
 </div>
 
 ---
