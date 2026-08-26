@@ -101,15 +101,6 @@ Também participei da diretoria da **RAS-IEEE UFRB**, incluindo atuação na vic
 
 ---
 
-## 📈 System Activity
-
-<div align="center">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=gbsalermo&bg_color=00000000&color=E5E7EB&line=B91C1C&point=EF4444&area=true&area_color=7F1D1D&hide_border=true&custom_title=SYSTEM%20ACTIVITY"
-  width="96%"
-  alt="GitHub activity graph"
-/>
 
 <br />
 
