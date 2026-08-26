@@ -101,9 +101,6 @@ Também participei da diretoria da **RAS-IEEE UFRB**, incluindo atuação na vic
 
 ---
 
-
-<br />
-
 <sub><b>BACKEND ↔ SYSTEMS ↔ HARDWARE</b></sub>
 
 </div>
