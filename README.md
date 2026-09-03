@@ -86,7 +86,7 @@ Também participei da diretoria da **RAS-IEEE UFRB**, incluindo atuação na vic
 
 ## 📌 Atualmente
 
-- 💼 **Embrapa** — desenvolvimento Java + Spring Boot, APIs REST e PostgreSQL
+- 💼 **Embrapa** — Estagiário em desenvolvimento Java + Spring Boot, APIs REST e PostgreSQL
 - 🎓 **UFRB** — Engenharia da Computação
 - ☕ **Backend** — Java, Spring Boot, APIs e arquitetura de sistemas
 - 🤖 **Engenharia** — robótica, automação e sistemas embarcados
